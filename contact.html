@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Architecture | Riajujjaman Raju</title>
+    <style>
+        :root {
+            --bg-black: #050505;
+            --layer-dark-green: #0a140e;
+            --layer-card-green: #0f2216;
+            --neon-green: #00ff66;
+            --neon-glow: rgba(0, 255, 102, 0.2);
+            --text-light: #e0e0e0;
+            --text-dim: #a0a0a0;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background-color: var(--bg-black); color: var(--text-light); line-height: 1.6; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+        header { display: flex; justify-content: space-between; align-items: center; padding: 1.5rem 0; border-bottom: 1px solid rgba(0, 255, 102, 0.1); margin-bottom: 4rem; }
+        .logo { font-size: 1.3rem; font-weight: bold; text-transform: uppercase; letter-spacing: 2px; }
+        .logo span { color: var(--neon-green); text-shadow: 0 0 10px var(--neon-green); }
+        nav { display: flex; gap: 2rem; }
+        nav a { color: var(--text-dim); text-decoration: none; text-transform: uppercase; font-size: 0.9rem; letter-spacing: 1px; }
+        nav a:hover, nav a.active { color: var(--neon-green); text-shadow: 0 0 8px var(--neon-glow); }
+        
+        .contact-section { background: linear-gradient(180deg, var(--bg-black), var(--layer-dark-green)); border: 2px dashed rgba(0, 255, 102, 0.3); border-radius: 16px; padding: 4rem 2rem; text-align: center; }
+        .contact-container { display: flex; flex-direction: column; align-items: center; gap: 2rem; }
+        .qr-frame { width: 180px; height: 180px; background: #fff; padding: 10px; border-radius: 12px; box-shadow: 0 0 25px var(--neon-glow); border: 2px solid var(--neon-green); }
+        .qr-img { width: 100%; height: 100%; object-fit: contain; }
+        .btn-whatsapp { display: inline-flex; align-items: center; border: 2px solid var(--neon-green); padding: 1rem 2.5rem; font-size: 1.1rem; font-weight: bold; text-decoration: none; border-radius: 30px; text-transform: uppercase; color: var(--neon-green); box-shadow: 0 0 15px var(--neon-glow); transition: all 0.3s; }
+        .btn-whatsapp:hover { background-color: var(--neon-green); color: var(--bg-black); box-shadow: 0 0 30px var(--neon-green); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">RIAJUJJAMAN <span>RAJU</span></div>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="matrix.html">Matrix</a>
+                <a href="deployments.html">Deployments</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+        </header>
+
+        <section class="contact-section">
+            <h2 style="font-size: 2rem; margin-bottom: 1rem; text-transform: uppercase;">Let's Deploy Something Big</h2>
+            <p style="color: var(--text-dim); margin-bottom: 2.5rem; max-width: 500px; margin-left: auto; margin-right: auto;">
+                Scan the custom QR code or tap the secure link below to clear a path straight to my WhatsApp line.
+            </p>
+            <div class="contact-container">
+                <div class="qr-frame">
+                    <img src="QR Code.jpeg" alt="WhatsApp QR Code Gateway" class="qr-img">
+                </div>
+                <div>
+                    <p style="font-family: monospace; color: var(--neon-green); margin-bottom: 1rem;">TEL // +880 1711-792777</p>
+                    <a href="https://wa.me/8801711792777" class="btn-whatsapp" target="_blank">Open WhatsApp Chat</a>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
